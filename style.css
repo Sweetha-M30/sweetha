@@ -1,0 +1,59 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    background: #f4f6f9;
+}
+
+/* Header */
+.header {
+    background: #1e293b;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+.tagline {
+    font-size: 14px;
+    color: #cbd5f5;
+}
+
+/* Navbar */
+.navbar {
+    background: #0f172a;
+    text-align: center;
+    padding: 12px;
+}
+
+.navbar a {
+    color: white;
+    margin: 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Sections */
+.section {
+    padding: 30px;
+}
+
+/* Cards */
+.card {
+    background: white;
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Contact */
+.contact a {
+    color: #2563eb;
+}
+
+/* Footer */
+.footer {
+    background: #1e293b;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
